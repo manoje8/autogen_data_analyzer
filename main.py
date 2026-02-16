@@ -20,7 +20,7 @@ async def main():
         await start_docker(docker)
 
         async for message in team.run_stream(task=task):
-            print("=*40")
+            print("="*40)
 
             if isinstance(message, TextMessage):
                 print(message.source, ":", message.content)
